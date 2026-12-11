@@ -89,7 +89,7 @@ def demo_wildcard(conn: Connection):
 
 def main():
     ap = argparse.ArgumentParser(description="Demo Fan-Out / Topic / Wildcard")
-    ap.add_argument("--broker", default="memory://",
+    ap.add_argument("--broker", default="amqp://guest:guest@localhost:5672//",
                     help="memory:// (default) atau amqp://guest:guest@localhost:5672//")
     args = ap.parse_args()
 
